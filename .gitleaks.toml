@@ -12,4 +12,16 @@
 [extend]
 useDefault = true
 
-# No entries yet.
+# Reviewed 30 Nov 2026, from the first full-history scan (1 finding, not a secret).
+
+# The final-answer redaction test feeds in a made-up token, header {"alg":"HS256"} and
+# payload {"sub":"operator"}, to prove it is removed. Its signature is shorter than any
+# real HS256 signature (43 characters), so it can't be valid. Only that header and
+# payload with a signature of 20 characters or fewer, only in this test.
+[[allowlists]]
+description = "Made-up token in the final-answer redaction test"
+targetRules = ["jwt"]
+condition = "AND"
+paths = ['''^test/insurance-bench-selfrun-transport\.test\.ts$''']
+regexTarget = "secret"
+regexes = ['''^eyJhbGciOiJIUzI1NiJ9\.eyJzdWIiOiJvcGVyYXRvciJ9\.[A-Za-z0-9_-]{0,20}$''']
