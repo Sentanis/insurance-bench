@@ -1,0 +1,15 @@
+# Reviewed allow-list for the Secret scan workflow (.github/workflows/secret-scan.yml).
+# Every gitleaks default rule stays on. Rules for an entry (docs/secret-scanning.md
+# in sentanis-company-brain):
+# - Only a reviewed non-secret, in a reviewed pull request, with a description
+#   that says what it is and why it is safe.
+# - As narrow as it can be: targetRules, condition = "AND", a path and a regex
+#   on the value or the match. Never a whole rule, a whole folder or a stopword list.
+# - Add a sample path inside each allow-listed area to .gitleaks-canary-paths,
+#   so the self-test proves a real secret there is still found.
+# - One exact finding goes in .gitleaksignore as its fingerprint instead.
+
+[extend]
+useDefault = true
+
+# No entries yet.
