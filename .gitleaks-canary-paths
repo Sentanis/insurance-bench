@@ -1,0 +1,3 @@
+# A sample path inside each allow-listed area of .gitleaks.toml. The secret scan's
+# self-test plants fake credentials at each and fails unless every one is found.
+test/insurance-bench-selfrun-transport.test.ts

@@ -1,0 +1,27 @@
+# Reviewed allow-list for the Secret scan workflow (.github/workflows/secret-scan.yml).
+# Every gitleaks default rule stays on. Rules for an entry (docs/secret-scanning.md
+# in sentanis-company-brain):
+# - Only a reviewed non-secret, in a reviewed pull request, with a description
+#   that says what it is and why it is safe.
+# - As narrow as it can be: targetRules, condition = "AND", a path and a regex
+#   on the value or the match. Never a whole rule, a whole folder or a stopword list.
+# - Add a sample path inside each allow-listed area to .gitleaks-canary-paths,
+#   so the self-test proves a real secret there is still found.
+# - One exact finding goes in .gitleaksignore as its fingerprint instead.
+
+[extend]
+useDefault = true
+
+# Reviewed 30 Nov 2026, from the first full-history scan (1 finding, not a secret).
+
+# The final-answer redaction test feeds in a made-up token, header {"alg":"HS256"} and
+# payload {"sub":"operator"}, to prove it is removed. Its signature is shorter than any
+# real HS256 signature (43 characters), so it can't be valid. Only that header and
+# payload with a signature of 20 characters or fewer, only in this test.
+[[allowlists]]
+description = "Made-up token in the final-answer redaction test"
+targetRules = ["jwt"]
+condition = "AND"
+paths = ['''^test/insurance-bench-selfrun-transport\.test\.ts$''']
+regexTarget = "secret"
+regexes = ['''^eyJhbGciOiJIUzI1NiJ9\.eyJzdWIiOiJvcGVyYXRvciJ9\.[A-Za-z0-9_-]{0,20}$''']
