@@ -1,0 +1,890 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-10-22",
+  "updatedAt": "2026-10-22T13:37:44.892661+00:00",
+  "profiles": [
+    {
+      "id": "gpt-6.1-sol-high",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "cohort": "session-20261022",
+      "metricRegistration": "posthoc-criterion-rescore",
+      "status": "completed",
+      "verified": true,
+      "measuredTasks": 32,
+      "expectedTasks": 32,
+      "score": 84.8172514619883,
+      "allPassComposite": 63.333333333333336,
+      "components": {
+        "legal-agent": {
+          "score": 85.9356725146199,
+          "allPassScore": 0,
+          "measured": 3,
+          "expected": 3
+        },
+        "legal-reasoning": {
+          "score": 66.66666666666667,
+          "allPassScore": 66.66666666666667,
+          "measured": 18,
+          "expected": 18
+        },
+        "documents": {
+          "score": 100,
+          "allPassScore": 100,
+          "measured": 4,
+          "expected": 4
+        },
+        "knowledge-work": {
+          "score": 100,
+          "allPassScore": 100,
+          "measured": 4,
+          "expected": 4
+        },
+        "insurance-workflows": {
+          "score": 66.66666666666667,
+          "allPassScore": 66.66666666666667,
+          "measured": 3,
+          "expected": 3
+        }
+      },
+      "candidateUsage": {
+        "inputTokens": 7507536,
+        "cachedInputTokens": 6962816,
+        "outputTokens": 61506,
+        "reasoningTokens": 8179,
+        "totalTokens": 7569042
+      },
+      "juryUsage": {
+        "inputTokens": 1234975,
+        "cachedInputTokens": 1105024,
+        "outputTokens": 17585,
+        "reasoningTokens": 2821,
+        "totalTokens": 1252560
+      },
+      "costUsd": {
+        "candidate": 2.4007815999999997,
+        "jury": 1.9266079999999999,
+        "combined": 4.3273896
+      },
+      "usageComplete": true
+    },
+    {
+      "id": "gpt-6-luna-high",
+      "model": "gpt-6-luna",
+      "effort": "high",
+      "cohort": "session-20261022",
+      "metricRegistration": "posthoc-criterion-rescore",
+      "status": "completed",
+      "verified": true,
+      "measuredTasks": 32,
+      "expectedTasks": 32,
+      "score": 73.37156995051731,
+      "allPassComposite": 55,
+      "components": {
+        "legal-agent": {
+          "score": 73.48627980206928,
+          "allPassScore": 0,
+          "measured": 3,
+          "expected": 3
+        },
+        "legal-reasoning": {
+          "score": 44.44444444444444,
+          "allPassScore": 44.44444444444444,
+          "measured": 18,
+          "expected": 18
+        },
+        "documents": {
+          "score": 75,
+          "allPassScore": 75,
+          "measured": 4,
+          "expected": 4
+        },
+        "knowledge-work": {
+          "score": 100,
+          "allPassScore": 100,
+          "measured": 4,
+          "expected": 4
+        },
+        "insurance-workflows": {
+          "score": 66.66666666666667,
+          "allPassScore": 66.66666666666667,
+          "measured": 3,
+          "expected": 3
+        }
+      },
+      "candidateUsage": {
+        "inputTokens": 12538648,
+        "cachedInputTokens": 11861632,
+        "outputTokens": 115189,
+        "reasoningTokens": 44350,
+        "totalTokens": 12653837
+      },
+      "juryUsage": {
+        "inputTokens": 1022041,
+        "cachedInputTokens": 921216,
+        "outputTokens": 17737,
+        "reasoningTokens": 4304,
+        "totalTokens": 1039778
+      },
+      "costUsd": {
+        "candidate": 0.24391242000000002,
+        "jury": 1.6737656,
+        "combined": 1.91767802
+      },
+      "usageComplete": true
+    },
+    {
+      "id": "gpt-6-astra-high",
+      "model": "gpt-6-astra",
+      "effort": "high",
+      "cohort": "session-20261022",
+      "metricRegistration": "posthoc-criterion-rescore",
+      "status": "completed",
+      "verified": true,
+      "measuredTasks": 32,
+      "expectedTasks": 32,
+      "score": 85.45560616284301,
+      "allPassComposite": 63.333333333333336,
+      "components": {
+        "legal-agent": {
+          "score": 88.48909131803869,
+          "allPassScore": 0,
+          "measured": 3,
+          "expected": 3
+        },
+        "legal-reasoning": {
+          "score": 66.66666666666667,
+          "allPassScore": 66.66666666666667,
+          "measured": 18,
+          "expected": 18
+        },
+        "documents": {
+          "score": 100,
+          "allPassScore": 100,
+          "measured": 4,
+          "expected": 4
+        },
+        "knowledge-work": {
+          "score": 100,
+          "allPassScore": 100,
+          "measured": 4,
+          "expected": 4
+        },
+        "insurance-workflows": {
+          "score": 66.66666666666667,
+          "allPassScore": 66.66666666666667,
+          "measured": 3,
+          "expected": 3
+        }
+      },
+      "candidateUsage": {
+        "inputTokens": 6974996,
+        "cachedInputTokens": 6430720,
+        "outputTokens": 62086,
+        "reasoningTokens": 6602,
+        "totalTokens": 7037082
+      },
+      "juryUsage": {
+        "inputTokens": 1293343,
+        "cachedInputTokens": 1150208,
+        "outputTokens": 18080,
+        "reasoningTokens": 3367,
+        "totalTokens": 1311423
+      },
+      "costUsd": {
+        "candidate": 14.97778,
+        "jury": 1.9411980000000002,
+        "combined": 16.918978
+      },
+      "usageComplete": true
+    },
+    {
+      "id": "gpt-6.1-sol-medium",
+      "model": "gpt-6.1-sol",
+      "effort": "medium",
+      "cohort": "session-20261022",
+      "metricRegistration": "posthoc-criterion-rescore",
+      "status": "completed",
+      "verified": true,
+      "measuredTasks": 32,
+      "expectedTasks": 32,
+      "score": 87.56100989653622,
+      "allPassComposite": 65,
+      "components": {
+        "legal-agent": {
+          "score": 90.24403958614486,
+          "allPassScore": 0,
+          "measured": 3,
+          "expected": 3
+        },
+        "legal-reasoning": {
+          "score": 77.77777777777777,
+          "allPassScore": 77.77777777777777,
+          "measured": 18,
+          "expected": 18
+        },
+        "documents": {
+          "score": 100,
+          "allPassScore": 100,
+          "measured": 4,
+          "expected": 4
+        },
+        "knowledge-work": {
+          "score": 100,
+          "allPassScore": 100,
+          "measured": 4,
+          "expected": 4
+        },
+        "insurance-workflows": {
+          "score": 66.66666666666667,
+          "allPassScore": 66.66666666666667,
+          "measured": 3,
+          "expected": 3
+        }
+      },
+      "candidateUsage": {
+        "inputTokens": 6876376,
+        "cachedInputTokens": 6470272,
+        "outputTokens": 42681,
+        "reasoningTokens": 4506,
+        "totalTokens": 6919057
+      },
+      "juryUsage": {
+        "inputTokens": 1181282,
+        "cachedInputTokens": 1019904,
+        "outputTokens": 17523,
+        "reasoningTokens": 3184,
+        "totalTokens": 1198805
+      },
+      "costUsd": {
+        "candidate": 1.8860452,
+        "jury": 2.0198324000000003,
+        "combined": 3.9058776
+      },
+      "usageComplete": true
+    },
+    {
+      "id": "gpt-6.1-sol-low",
+      "model": "gpt-6.1-sol",
+      "effort": "low",
+      "cohort": "session-20261022",
+      "metricRegistration": "posthoc-criterion-rescore",
+      "status": "completed",
+      "verified": true,
+      "measuredTasks": 32,
+      "expectedTasks": 32,
+      "score": 77.81938821412506,
+      "allPassComposite": 56.66666666666667,
+      "components": {
+        "legal-agent": {
+          "score": 84.61088618983355,
+          "allPassScore": 0,
+          "measured": 3,
+          "expected": 3
+        },
+        "legal-reasoning": {
+          "score": 66.66666666666667,
+          "allPassScore": 66.66666666666667,
+          "measured": 18,
+          "expected": 18
+        },
+        "documents": {
+          "score": 100,
+          "allPassScore": 100,
+          "measured": 4,
+          "expected": 4
+        },
+        "knowledge-work": {
+          "score": 100,
+          "allPassScore": 100,
+          "measured": 4,
+          "expected": 4
+        },
+        "insurance-workflows": {
+          "score": 33.333333333333336,
+          "allPassScore": 33.333333333333336,
+          "measured": 3,
+          "expected": 3
+        }
+      },
+      "candidateUsage": {
+        "inputTokens": 5686196,
+        "cachedInputTokens": 5287808,
+        "outputTokens": 35618,
+        "reasoningTokens": 2743,
+        "totalTokens": 5721814
+      },
+      "juryUsage": {
+        "inputTokens": 1209483,
+        "cachedInputTokens": 1054720,
+        "outputTokens": 17779,
+        "reasoningTokens": 3559,
+        "totalTokens": 1227262
+      },
+      "costUsd": {
+        "candidate": 1.6817368000000001,
+        "jury": 1.7998568000000001,
+        "combined": 3.4815936
+      },
+      "usageComplete": true
+    },
+    {
+      "id": "gpt-6.1-sol-xhigh",
+      "model": "gpt-6.1-sol",
+      "effort": "xhigh",
+      "cohort": "session-efforts-with-gap-recovery-20261022",
+      "metricRegistration": "prospective-criterion",
+      "status": "completed",
+      "verified": true,
+      "measuredTasks": 32,
+      "expectedTasks": 32,
+      "score": 83.68505398110662,
+      "allPassComposite": 61.66666666666667,
+      "components": {
+        "legal-agent": {
+          "score": 88.07354925775978,
+          "allPassScore": 0.0,
+          "measured": 3,
+          "expected": 3
+        },
+        "legal-reasoning": {
+          "score": 55.55555555555556,
+          "allPassScore": 55.55555555555556,
+          "measured": 18,
+          "expected": 18
+        },
+        "documents": {
+          "score": 100.0,
+          "allPassScore": 100.0,
+          "measured": 4,
+          "expected": 4
+        },
+        "knowledge-work": {
+          "score": 100.0,
+          "allPassScore": 100.0,
+          "measured": 4,
+          "expected": 4
+        },
+        "insurance-workflows": {
+          "score": 66.66666666666667,
+          "allPassScore": 66.66666666666667,
+          "measured": 3,
+          "expected": 3
+        }
+      },
+      "candidateUsage": {
+        "inputTokens": 5973219,
+        "cachedInputTokens": 5568896,
+        "outputTokens": 77094,
+        "reasoningTokens": 17067,
+        "totalTokens": 6050313
+      },
+      "juryUsage": {
+        "inputTokens": 2732375,
+        "cachedInputTokens": 2397568,
+        "outputTokens": 22610,
+        "reasoningTokens": 3506,
+        "totalTokens": 2754985
+      },
+      "costUsd": {
+        "candidate": 2.1364756000000003,
+        "jury": 4.0495892,
+        "combined": 6.1860648000000005
+      },
+      "usageComplete": true,
+      "recoveryScope": "Original gaps recovered; completed answers preserved",
+      "verificationReceipt": "replay-verification.json",
+      "usageScope": "Initial candidate/jury attempts plus all recovery work; coordinator excluded. Recovery tokens also preserved separately."
+    },
+    {
+      "id": "gpt-6.1-sol-max",
+      "model": "gpt-6.1-sol",
+      "effort": "max",
+      "cohort": "session-efforts-with-gap-recovery-20261022",
+      "metricRegistration": "prospective-criterion",
+      "status": "completed",
+      "verified": true,
+      "measuredTasks": 32,
+      "expectedTasks": 32,
+      "score": 86.59103688708953,
+      "allPassComposite": 65.0,
+      "components": {
+        "legal-agent": {
+          "score": 86.36414754835808,
+          "allPassScore": 0.0,
+          "measured": 3,
+          "expected": 3
+        },
+        "legal-reasoning": {
+          "score": 77.77777777777777,
+          "allPassScore": 77.77777777777777,
+          "measured": 18,
+          "expected": 18
+        },
+        "documents": {
+          "score": 100.0,
+          "allPassScore": 100.0,
+          "measured": 4,
+          "expected": 4
+        },
+        "knowledge-work": {
+          "score": 100.0,
+          "allPassScore": 100.0,
+          "measured": 4,
+          "expected": 4
+        },
+        "insurance-workflows": {
+          "score": 66.66666666666667,
+          "allPassScore": 66.66666666666667,
+          "measured": 3,
+          "expected": 3
+        }
+      },
+      "candidateUsage": {
+        "inputTokens": 6061684,
+        "cachedInputTokens": 5660544,
+        "outputTokens": 90370,
+        "reasoningTokens": 29194,
+        "totalTokens": 6152054
+      },
+      "juryUsage": {
+        "inputTokens": 1678202,
+        "cachedInputTokens": 1502080,
+        "outputTokens": 19273,
+        "reasoningTokens": 2606,
+        "totalTokens": 1697475
+      },
+      "costUsd": {
+        "candidate": 2.2720344,
+        "jury": 2.6005308,
+        "combined": 4.8725652
+      },
+      "usageComplete": true,
+      "recoveryScope": "Original gaps recovered; completed answers preserved",
+      "verificationReceipt": "replay-verification.json",
+      "usageScope": "Initial candidate/jury attempts plus all recovery work; coordinator excluded. Recovery tokens also preserved separately."
+    },
+    {
+      "id": "gpt-6-luna-low",
+      "model": "gpt-6-luna",
+      "effort": "low",
+      "cohort": "session-efforts-with-gap-recovery-20261022",
+      "metricRegistration": "prospective-criterion",
+      "status": "completed",
+      "verified": true,
+      "measuredTasks": 32,
+      "expectedTasks": 32,
+      "score": 58.5028677462888,
+      "allPassComposite": 40.0,
+      "components": {
+        "legal-agent": {
+          "score": 74.0114709851552,
+          "allPassScore": 0.0,
+          "measured": 3,
+          "expected": 3
+        },
+        "legal-reasoning": {
+          "score": 55.55555555555556,
+          "allPassScore": 55.55555555555556,
+          "measured": 18,
+          "expected": 18
+        },
+        "documents": {
+          "score": 75.0,
+          "allPassScore": 75.0,
+          "measured": 4,
+          "expected": 4
+        },
+        "knowledge-work": {
+          "score": 50.0,
+          "allPassScore": 50.0,
+          "measured": 4,
+          "expected": 4
+        },
+        "insurance-workflows": {
+          "score": 33.333333333333336,
+          "allPassScore": 33.333333333333336,
+          "measured": 3,
+          "expected": 3
+        }
+      },
+      "candidateUsage": {
+        "inputTokens": 18998270,
+        "cachedInputTokens": 18312320,
+        "outputTokens": 131455,
+        "reasoningTokens": 55604,
+        "totalTokens": 19129725
+      },
+      "juryUsage": {
+        "inputTokens": 1022679,
+        "cachedInputTokens": 894208,
+        "outputTokens": 15820,
+        "reasoningTokens": 1765,
+        "totalTokens": 1038499
+      },
+      "costUsd": {
+        "candidate": 0.3174457,
+        "jury": 1.704566,
+        "combined": 2.0220117
+      },
+      "usageComplete": true,
+      "verificationReceipt": "replay-verification.json",
+      "recoveryScope": "Original gaps recovered; completed answers preserved; disclosed timing/marker protocol exception, original answers unchanged",
+      "protocolDeviation": true,
+      "usageScope": "Initial candidate/jury attempts plus all recovery work; coordinator excluded. Recovery tokens also preserved separately."
+    },
+    {
+      "id": "gpt-6-luna-medium",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "cohort": "session-efforts-20261022",
+      "metricRegistration": "prospective-criterion",
+      "status": "completed",
+      "verified": true,
+      "measuredTasks": 32,
+      "expectedTasks": 32,
+      "score": 60.08617296446244,
+      "allPassComposite": 44.16666666666667,
+      "components": {
+        "legal-agent": {
+          "score": 63.67802519118309,
+          "allPassScore": 0.0,
+          "measured": 3,
+          "expected": 3
+        },
+        "legal-reasoning": {
+          "score": 61.111111111111114,
+          "allPassScore": 61.111111111111114,
+          "measured": 18,
+          "expected": 18
+        },
+        "documents": {
+          "score": 100.0,
+          "allPassScore": 100.0,
+          "measured": 4,
+          "expected": 4
+        },
+        "knowledge-work": {
+          "score": 75.0,
+          "allPassScore": 75.0,
+          "measured": 4,
+          "expected": 4
+        },
+        "insurance-workflows": {
+          "score": 0.0,
+          "allPassScore": 0.0,
+          "measured": 3,
+          "expected": 3
+        }
+      },
+      "candidateUsage": {
+        "inputTokens": 12544968,
+        "cachedInputTokens": 11926784,
+        "outputTokens": 87957,
+        "reasoningTokens": 35376,
+        "totalTokens": 12632925
+      },
+      "juryUsage": {
+        "inputTokens": 1056337,
+        "cachedInputTokens": 920320,
+        "outputTokens": 16145,
+        "reasoningTokens": 1822,
+        "totalTokens": 1072482
+      },
+      "costUsd": {
+        "candidate": 0.22506473999999999,
+        "jury": 1.8552312,
+        "combined": 2.08029594
+      },
+      "usageComplete": true,
+      "verificationReceipt": "replay-verification.json",
+      "usageScope": "Initial candidate/jury attempts plus all recovery work; coordinator excluded. Recovery tokens also preserved separately."
+    },
+    {
+      "id": "gpt-6-luna-xhigh",
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "cohort": "session-efforts-with-gap-recovery-20261022",
+      "metricRegistration": "prospective-criterion",
+      "status": "completed",
+      "verified": true,
+      "measuredTasks": 32,
+      "expectedTasks": 32,
+      "score": 70.84964012595593,
+      "allPassComposite": 53.333333333333336,
+      "components": {
+        "legal-agent": {
+          "score": 70.06522717049033,
+          "allPassScore": 0.0,
+          "measured": 3,
+          "expected": 3
+        },
+        "legal-reasoning": {
+          "score": 44.44444444444444,
+          "allPassScore": 44.44444444444444,
+          "measured": 18,
+          "expected": 18
+        },
+        "documents": {
+          "score": 100.0,
+          "allPassScore": 100.0,
+          "measured": 4,
+          "expected": 4
+        },
+        "knowledge-work": {
+          "score": 100.0,
+          "allPassScore": 100.0,
+          "measured": 4,
+          "expected": 4
+        },
+        "insurance-workflows": {
+          "score": 33.333333333333336,
+          "allPassScore": 33.333333333333336,
+          "measured": 3,
+          "expected": 3
+        }
+      },
+      "candidateUsage": {
+        "inputTokens": 14833526,
+        "cachedInputTokens": 14161152,
+        "outputTokens": 154419,
+        "reasoningTokens": 91899,
+        "totalTokens": 14987945
+      },
+      "juryUsage": {
+        "inputTokens": 1164955,
+        "cachedInputTokens": 1037312,
+        "outputTokens": 16964,
+        "reasoningTokens": 2316,
+        "totalTokens": 1181919
+      },
+      "costUsd": {
+        "candidate": 0.28605842000000004,
+        "jury": 1.9786012,
+        "combined": 2.2646596199999998
+      },
+      "usageComplete": true,
+      "recoveryScope": "Original gaps recovered; completed answers preserved",
+      "verificationReceipt": "replay-verification.json",
+      "usageScope": "Initial candidate/jury attempts plus all recovery work; coordinator excluded. Recovery tokens also preserved separately."
+    },
+    {
+      "id": "gpt-6-luna-max",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "cohort": "session-efforts-20261022",
+      "metricRegistration": "prospective-criterion",
+      "status": "completed",
+      "verified": true,
+      "measuredTasks": 32,
+      "expectedTasks": 32,
+      "score": 79.74499550157446,
+      "allPassComposite": 61.66666666666667,
+      "components": {
+        "legal-agent": {
+          "score": 72.31331533963113,
+          "allPassScore": 0.0,
+          "measured": 3,
+          "expected": 3
+        },
+        "legal-reasoning": {
+          "score": 55.55555555555556,
+          "allPassScore": 55.55555555555556,
+          "measured": 18,
+          "expected": 18
+        },
+        "documents": {
+          "score": 100.0,
+          "allPassScore": 100.0,
+          "measured": 4,
+          "expected": 4
+        },
+        "knowledge-work": {
+          "score": 100.0,
+          "allPassScore": 100.0,
+          "measured": 4,
+          "expected": 4
+        },
+        "insurance-workflows": {
+          "score": 66.66666666666667,
+          "allPassScore": 66.66666666666667,
+          "measured": 3,
+          "expected": 3
+        }
+      },
+      "candidateUsage": {
+        "inputTokens": 13813708,
+        "cachedInputTokens": 13117056,
+        "outputTokens": 154899,
+        "reasoningTokens": 94599,
+        "totalTokens": 13968607
+      },
+      "juryUsage": {
+        "inputTokens": 1011849,
+        "cachedInputTokens": 912640,
+        "outputTokens": 15624,
+        "reasoningTokens": 1967,
+        "totalTokens": 1027473
+      },
+      "costUsd": {
+        "candidate": 0.27828526000000003,
+        "jury": 1.6138372,
+        "combined": 1.8921224600000002
+      },
+      "usageComplete": true,
+      "verificationReceipt": "replay-verification.json",
+      "usageScope": "Initial candidate/jury attempts plus all recovery work; coordinator excluded. Recovery tokens also preserved separately."
+    },
+    {
+      "id": "gpt-5.6-terra-high",
+      "model": "gpt-5.6-terra",
+      "effort": "high",
+      "cohort": "session-efforts-with-gap-recovery-20261022",
+      "metricRegistration": "prospective-criterion",
+      "status": "completed",
+      "verified": true,
+      "measuredTasks": 32,
+      "expectedTasks": 32,
+      "score": 80.81084120557804,
+      "allPassComposite": 61.66666666666667,
+      "components": {
+        "legal-agent": {
+          "score": 76.57669815564553,
+          "allPassScore": 0.0,
+          "measured": 3,
+          "expected": 3
+        },
+        "legal-reasoning": {
+          "score": 55.55555555555556,
+          "allPassScore": 55.55555555555556,
+          "measured": 18,
+          "expected": 18
+        },
+        "documents": {
+          "score": 100.0,
+          "allPassScore": 100.0,
+          "measured": 4,
+          "expected": 4
+        },
+        "knowledge-work": {
+          "score": 100.0,
+          "allPassScore": 100.0,
+          "measured": 4,
+          "expected": 4
+        },
+        "insurance-workflows": {
+          "score": 66.66666666666667,
+          "allPassScore": 66.66666666666667,
+          "measured": 3,
+          "expected": 3
+        }
+      },
+      "candidateUsage": {
+        "inputTokens": 23184525,
+        "cachedInputTokens": 22229888,
+        "outputTokens": 102817,
+        "reasoningTokens": 36367,
+        "totalTokens": 23287342
+      },
+      "juryUsage": {
+        "inputTokens": 1024851,
+        "cachedInputTokens": 896896,
+        "outputTokens": 15703,
+        "reasoningTokens": 1738,
+        "totalTokens": 1040554
+      },
+      "costUsd": {
+        "candidate": 7.5890556,
+        "jury": 1.813884,
+        "combined": 9.4029396
+      },
+      "usageComplete": true,
+      "recoveryScope": "Original gaps recovered; completed answers preserved",
+      "verificationReceipt": "replay-verification.json",
+      "usageScope": "Initial candidate/jury attempts plus all recovery work; coordinator excluded. Recovery tokens also preserved separately."
+    },
+    {
+      "id": "gpt-5.6-luna-high",
+      "model": "gpt-5.6-luna",
+      "effort": "high",
+      "cohort": "session-efforts-20261022",
+      "metricRegistration": "prospective-criterion",
+      "status": "completed",
+      "verified": true,
+      "measuredTasks": 32,
+      "expectedTasks": 32,
+      "score": 83.12148560503823,
+      "allPassComposite": 63.333333333333336,
+      "components": {
+        "legal-agent": {
+          "score": 79.15260908681961,
+          "allPassScore": 0.0,
+          "measured": 3,
+          "expected": 3
+        },
+        "legal-reasoning": {
+          "score": 55.55555555555556,
+          "allPassScore": 55.55555555555556,
+          "measured": 18,
+          "expected": 18
+        },
+        "documents": {
+          "score": 100.0,
+          "allPassScore": 100.0,
+          "measured": 4,
+          "expected": 4
+        },
+        "knowledge-work": {
+          "score": 75.0,
+          "allPassScore": 75.0,
+          "measured": 4,
+          "expected": 4
+        },
+        "insurance-workflows": {
+          "score": 100.0,
+          "allPassScore": 100.0,
+          "measured": 3,
+          "expected": 3
+        }
+      },
+      "candidateUsage": {
+        "inputTokens": 12694176,
+        "cachedInputTokens": 11856640,
+        "outputTokens": 131262,
+        "reasoningTokens": 60246,
+        "totalTokens": 12825438
+      },
+      "juryUsage": {
+        "inputTokens": 1051527,
+        "cachedInputTokens": 902144,
+        "outputTokens": 16244,
+        "reasoningTokens": 2078,
+        "totalTokens": 1067771
+      },
+      "costUsd": {
+        "candidate": 0.5621544,
+        "jury": 1.961174,
+        "combined": 2.5233284
+      },
+      "usageComplete": true,
+      "verificationReceipt": "replay-verification.json",
+      "usageScope": "Initial candidate/jury attempts plus all recovery work; coordinator excluded. Recovery tokens also preserved separately."
+    }
+  ],
+  "weights": {
+    "legal-agent": 25,
+    "legal-reasoning": 15,
+    "documents": 20,
+    "knowledge-work": 20,
+    "insurance-workflows": 20
+  },
+  "qualifications": [
+    "32-task descriptive development panel. Configurations share identical task inputs and native simulator context.",
+    "Legal criterion-pass mean gives partial credit; strict all-pass composite retained separately. First five criterion scores are posthoc user-requested analysis; subsequent eight registered prospectively.",
+    "No independent expert validation or stable model-ranking claim. Configured model/effort confirmed in local session control metadata.",
+    "Token counts are actual per-agent local usage telemetry, including system/context and file I/O overhead. Cached input is a subset of input; reasoning is a subset of output.",
+    "Cost estimates use OpenAI Standard API prices as of2026-10-22; they are API-equivalent estimates, not subscription charges. Candidate and anonymous jury usage separate; diagnostic first-pass juries, coordinators, top-level setup and research excluded.",
+    "Ongoing profiles have no published score until replay verification completes."
+  ],
+  "pricingSource": "https://developers.openai.com/api/docs/pricing"
+}

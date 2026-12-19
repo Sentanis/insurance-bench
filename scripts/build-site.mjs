@@ -14,3 +14,6 @@ for (const file of files) {
 rmSync('dist', { recursive: true, force: true });
 cpSync('public', 'dist', { recursive: true });
 console.log('Verified and built ' + files.length + ' exact static deployment artifacts.');
+// Offline aggregate views are additive; the frozen publication remains verified.
+const { execFileSync } = await import('node:child_process');
+execFileSync(process.execPath, ['--import', 'tsx', '--input-type=module', '-e', "import { buildPublicViews } from './scripts/build-insurance-bench-views.ts'; await buildPublicViews();"], { stdio: 'inherit' });

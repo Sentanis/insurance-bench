@@ -1,0 +1,695 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-10-22",
+  "version": "Native work v2",
+  "registrationSha256": "302afd5516f5b29fc7d0882728ca63cf2bf34b75bd3cfb9fd3bcd3c5996b20ac",
+  "state": "Running",
+  "tasks": [
+    {
+      "title": "Lawyers / aad21e4c",
+      "lane": "Professional work",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "Editors / 3a4c347c",
+      "lane": "Professional work",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "Sales Managers / 69a8ef86",
+      "lane": "Professional work",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "Financial Managers / b78fd844",
+      "lane": "Professional work",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "Project Management Specialists / fd6129bd",
+      "lane": "Professional work",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "General and Operations Managers / 6436ff9e",
+      "lane": "Professional work",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "Administrative Services Managers / a328feea",
+      "lane": "Professional work",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "Buyers and Purchasing Agents / 15ddd28d",
+      "lane": "Professional work",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "Computer and Information Systems Managers / cebf301e",
+      "lane": "Professional work",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "Industrial Engineers / 8a7b6fca",
+      "lane": "Professional work",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "First-Line Supervisors of Office and Administrative Support Workers / 4d1a8410",
+      "lane": "Professional work",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "Property, Real Estate, and Community Association Managers / ed2bc14c",
+      "lane": "Professional work",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "Accountants and Auditors / 7d7fc9a7",
+      "lane": "Native artifacts",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "Compliance Officers / dfb4e0cd",
+      "lane": "Native artifacts",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "Financial Managers / b39a5aa7",
+      "lane": "Native artifacts",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "Project Management Specialists / ce864f41",
+      "lane": "Native artifacts",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "Computer and Information Systems Managers / c357f0e2",
+      "lane": "Native artifacts",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "First-Line Supervisors of Office and Administrative Support Workers / 40a8c4b1",
+      "lane": "Native artifacts",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "First-Line Supervisors of Production and Operating Workers / 1752cb53",
+      "lane": "Native artifacts",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "Medical Secretaries and Administrative Assistants / a0552909",
+      "lane": "Native artifacts",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "Order Clerks / 1137e2bb",
+      "lane": "Native artifacts",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "First-Line Supervisors of Non-Retail Sales Workers / e996036e",
+      "lane": "Native artifacts",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "Shipping, Receiving, and Inventory Clerks / 11dcc268",
+      "lane": "Native artifacts",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products / fe0d3941",
+      "lane": "Native artifacts",
+      "source": "GDPval public release",
+      "sourceUrl": "https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf"
+    },
+    {
+      "title": "Compliance Gap Analysis: Insurance Product Filing Against Washington State Regulatory Requirements",
+      "lane": "Legal work",
+      "source": "Harvey LAB",
+      "sourceUrl": "https://github.com/harveyai/harvey-labs/blob/81d6a31b22d7c9f661cda4770cffcc12a5735dc2/tasks/insurance/compare-insurance-application-filing-against-state-regulatory-requirements/task.json"
+    },
+    {
+      "title": "Draft Stock Purchase Agreement for Acquisition of Property & Casualty Insurer",
+      "lane": "Legal work",
+      "source": "Harvey LAB",
+      "sourceUrl": "https://github.com/harveyai/harvey-labs/blob/81d6a31b22d7c9f661cda4770cffcc12a5735dc2/tasks/insurance/draft-insurance-acquisition-agreement/task.json"
+    },
+    {
+      "title": "Identify Compliance Issues in Commercial Property Insurance Policy Form Filing \u2014 Regulatory Issue Memorandum",
+      "lane": "Legal work",
+      "source": "Harvey LAB",
+      "sourceUrl": "https://github.com/harveyai/harvey-labs/blob/81d6a31b22d7c9f661cda4770cffcc12a5735dc2/tasks/insurance/identify-compliance-issues-in-commercial-property-insurance-policy-form-filing/task.json"
+    },
+    {
+      "title": "Construction Project Insurance Gap Analysis \u2014 Issue Identification Memorandum",
+      "lane": "Legal work",
+      "source": "Harvey LAB",
+      "sourceUrl": "https://github.com/harveyai/harvey-labs/blob/81d6a31b22d7c9f661cda4770cffcc12a5735dc2/tasks/insurance/review-insurance-policy/task.json"
+    },
+    {
+      "title": "Draft Reservation of Rights Letter for CGL Insurance Coverage Dispute Involving Structural Steel Product Liability Claim",
+      "lane": "Legal work",
+      "source": "Harvey LAB",
+      "sourceUrl": "https://github.com/harveyai/harvey-labs/blob/81d6a31b22d7c9f661cda4770cffcc12a5735dc2/tasks/insurance/draft-reservation-of-rights-letter/task.json"
+    },
+    {
+      "title": "Analyze Property Damage Claim Against Commercial Policy Exclusions \u2014 Coverage Determination Memorandum",
+      "lane": "Legal work",
+      "source": "Harvey LAB",
+      "sourceUrl": "https://github.com/harveyai/harvey-labs/blob/81d6a31b22d7c9f661cda4770cffcc12a5735dc2/tasks/insurance/analyze-property-damage-claim-against-commercial-policy-exclusions/task.json"
+    },
+    {
+      "title": "Redline Credit Support Annex Subsequent Turn",
+      "lane": "Legal work",
+      "source": "Harvey LAB",
+      "sourceUrl": "https://github.com/harveyai/harvey-labs/blob/81d6a31b22d7c9f661cda4770cffcc12a5735dc2/tasks/contracts/banking/credit-support-annex-subsequent-turn-redline/task.json"
+    },
+    {
+      "title": "Draft Trademark License Agreement First Version",
+      "lane": "Legal work",
+      "source": "Harvey LAB",
+      "sourceUrl": "https://github.com/harveyai/harvey-labs/blob/81d6a31b22d7c9f661cda4770cffcc12a5735dc2/tasks/contracts/ip-licensing/license-agreement-first-draft/scenario-05/task.json"
+    },
+    {
+      "title": "Draft Stock Purchase Agreement from Precedent and Term Sheet for Bolt-On Acquisition of Specialty Chemical Distributor",
+      "lane": "Legal work",
+      "source": "Harvey LAB",
+      "sourceUrl": "https://github.com/harveyai/harvey-labs/blob/81d6a31b22d7c9f661cda4770cffcc12a5735dc2/tasks/corporate-ma/draft-ma-agreement-from-precedent/scenario-01/task.json"
+    },
+    {
+      "title": "Draft Seller-Favorable Markup of Asset Purchase Agreement for Environmental Services Acquisition",
+      "lane": "Legal work",
+      "source": "Harvey LAB",
+      "sourceUrl": "https://github.com/harveyai/harvey-labs/blob/81d6a31b22d7c9f661cda4770cffcc12a5735dc2/tasks/corporate-ma/draft-spa-markup/task.json"
+    },
+    {
+      "title": "Identify Deficiencies in Corporate Authorization Documents for Senior Secured Credit Facility Closing",
+      "lane": "Legal work",
+      "source": "Harvey LAB",
+      "sourceUrl": "https://github.com/harveyai/harvey-labs/blob/81d6a31b22d7c9f661cda4770cffcc12a5735dc2/tasks/banking-finance/identify-defective-corporate-authorization-documents/task.json"
+    },
+    {
+      "title": "Draft Third Amendment to Senior Secured Credit Facility for Specialty Chemical Manufacturer",
+      "lane": "Legal work",
+      "source": "Harvey LAB",
+      "sourceUrl": "https://github.com/harveyai/harvey-labs/blob/81d6a31b22d7c9f661cda4770cffcc12a5735dc2/tasks/banking-finance/draft-amendment-to-credit-agreement/task.json"
+    }
+  ],
+  "profiles": [
+    {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "state": "running",
+      "measured": 0,
+      "expected": 36,
+      "verified": false,
+      "score": null,
+      "strictSuccess": null,
+      "candidateUsage": null,
+      "juryUsage": null,
+      "costUsd": {
+        "candidate": null,
+        "jury": null
+      },
+      "lanes": [
+        {
+          "label": "Professional work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Native artifacts",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Legal work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        }
+      ]
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "high",
+      "state": "running",
+      "measured": 0,
+      "expected": 36,
+      "verified": false,
+      "score": null,
+      "strictSuccess": null,
+      "candidateUsage": null,
+      "juryUsage": null,
+      "costUsd": {
+        "candidate": null,
+        "jury": null
+      },
+      "lanes": [
+        {
+          "label": "Professional work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Native artifacts",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Legal work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        }
+      ]
+    },
+    {
+      "model": "gpt-6-astra",
+      "effort": "high",
+      "state": "running",
+      "measured": 0,
+      "expected": 36,
+      "verified": false,
+      "score": null,
+      "strictSuccess": null,
+      "candidateUsage": null,
+      "juryUsage": null,
+      "costUsd": {
+        "candidate": null,
+        "jury": null
+      },
+      "lanes": [
+        {
+          "label": "Professional work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Native artifacts",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Legal work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "effort": "medium",
+      "state": "running",
+      "measured": 0,
+      "expected": 36,
+      "verified": false,
+      "score": null,
+      "strictSuccess": null,
+      "candidateUsage": null,
+      "juryUsage": null,
+      "costUsd": {
+        "candidate": null,
+        "jury": null
+      },
+      "lanes": [
+        {
+          "label": "Professional work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Native artifacts",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Legal work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "effort": "low",
+      "state": "running",
+      "measured": 0,
+      "expected": 36,
+      "verified": false,
+      "score": null,
+      "strictSuccess": null,
+      "candidateUsage": null,
+      "juryUsage": null,
+      "costUsd": {
+        "candidate": null,
+        "jury": null
+      },
+      "lanes": [
+        {
+          "label": "Professional work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Native artifacts",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Legal work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "effort": "xhigh",
+      "state": "running",
+      "measured": 0,
+      "expected": 36,
+      "verified": false,
+      "score": null,
+      "strictSuccess": null,
+      "candidateUsage": null,
+      "juryUsage": null,
+      "costUsd": {
+        "candidate": null,
+        "jury": null
+      },
+      "lanes": [
+        {
+          "label": "Professional work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Native artifacts",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Legal work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        }
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "effort": "max",
+      "state": "running",
+      "measured": 0,
+      "expected": 36,
+      "verified": false,
+      "score": null,
+      "strictSuccess": null,
+      "candidateUsage": null,
+      "juryUsage": null,
+      "costUsd": {
+        "candidate": null,
+        "jury": null
+      },
+      "lanes": [
+        {
+          "label": "Professional work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Native artifacts",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Legal work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        }
+      ]
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "low",
+      "state": "running",
+      "measured": 0,
+      "expected": 36,
+      "verified": false,
+      "score": null,
+      "strictSuccess": null,
+      "candidateUsage": null,
+      "juryUsage": null,
+      "costUsd": {
+        "candidate": null,
+        "jury": null
+      },
+      "lanes": [
+        {
+          "label": "Professional work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Native artifacts",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Legal work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        }
+      ]
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "state": "running",
+      "measured": 0,
+      "expected": 36,
+      "verified": false,
+      "score": null,
+      "strictSuccess": null,
+      "candidateUsage": null,
+      "juryUsage": null,
+      "costUsd": {
+        "candidate": null,
+        "jury": null
+      },
+      "lanes": [
+        {
+          "label": "Professional work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Native artifacts",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Legal work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        }
+      ]
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "state": "running",
+      "measured": 0,
+      "expected": 36,
+      "verified": false,
+      "score": null,
+      "strictSuccess": null,
+      "candidateUsage": null,
+      "juryUsage": null,
+      "costUsd": {
+        "candidate": null,
+        "jury": null
+      },
+      "lanes": [
+        {
+          "label": "Professional work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Native artifacts",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Legal work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        }
+      ]
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "state": "running",
+      "measured": 0,
+      "expected": 36,
+      "verified": false,
+      "score": null,
+      "strictSuccess": null,
+      "candidateUsage": null,
+      "juryUsage": null,
+      "costUsd": {
+        "candidate": null,
+        "jury": null
+      },
+      "lanes": [
+        {
+          "label": "Professional work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Native artifacts",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Legal work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        }
+      ]
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "effort": "high",
+      "state": "running",
+      "measured": 0,
+      "expected": 36,
+      "verified": false,
+      "score": null,
+      "strictSuccess": null,
+      "candidateUsage": null,
+      "juryUsage": null,
+      "costUsd": {
+        "candidate": null,
+        "jury": null
+      },
+      "lanes": [
+        {
+          "label": "Professional work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Native artifacts",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Legal work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        }
+      ]
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "effort": "high",
+      "state": "running",
+      "measured": 0,
+      "expected": 36,
+      "verified": false,
+      "score": null,
+      "strictSuccess": null,
+      "candidateUsage": null,
+      "juryUsage": null,
+      "costUsd": {
+        "candidate": null,
+        "jury": null
+      },
+      "lanes": [
+        {
+          "label": "Professional work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Native artifacts",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        },
+        {
+          "label": "Legal work",
+          "measured": 0,
+          "expected": 12,
+          "score": null
+        }
+      ]
+    }
+  ]
+}
